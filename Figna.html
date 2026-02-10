@@ -1,0 +1,1535 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Figma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto';
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: black;
+            color: #fff;
+        }
+        h1, p {
+            background: transparent;
+        }
+        .first {
+            width: 100%;
+            height: 110vh;
+            background: url('bosh.png') no-repeat center/cover;
+            filter: brightness(1.4);
+            position: relative;
+        }
+        .logo {
+            width: 285px;
+            height: 135px;
+            margin: 20px 0 0 140px;
+        }
+        .big {
+            margin-top: 290px;
+            margin-left: 140px;
+            font-size: 100px;
+            font-weight: 100;
+            line-height: 1;
+            width: 800px;
+            color: #ffffff;
+        }
+        .qabul {
+            margin-top: 12px;
+            margin-left: 140px;
+            font-size: 16px;
+            font-weight: 200;
+            letter-spacing: 2px;
+            color: #ffffff;
+        }
+        .tugma {
+            width: 269px;
+            height: 61px;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            border-radius: 33px;
+            background: linear-gradient(91.56deg, #D15A1A 5.5%, #EAB425 48.47%, #ECD85A 96.17%);
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-left: 140px;
+            margin-top: 184px;
+            cursor: pointer;
+            border: none;
+        }
+        .second {
+            width: 100%;
+            background-color: black;
+            position: relative;
+            padding: 100px 0 50px 140px;
+        }
+        .second .teg {
+            font-size: 82px;
+            font-weight: 300;
+            color: #F3D7B3;
+        }
+
+        .second .sila {
+            font-size: 46px;
+            font-weight: 200;
+            margin-top: 30px;
+            color: #ffffff;
+            max-width: 600px;
+            line-height: 1.3;
+        }
+        .second .nur {
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 50%;
+            object-fit: cover;
+            filter: brightness(1.4);
+        }
+
+        .third {
+            padding: 50px ;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center ;
+        }
+        .siz {
+            font-size: 92px;
+            font-weight: 300;
+            color: #F3D7B3;
+            margin-bottom: 50px;
+            line-height: 1;
+        }
+        .col1, .col2, .col3, .col4 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 50px;
+            gap: 300px;
+            width: 70%;
+        }
+        .col1 img, .col2 img, .col3 img, .col4 img {
+            width: 436px;
+            height: 436px;
+            object-fit: cover;
+        }
+        .col1 .izoh, .col2 .izoh, .col3 .izoh, .col4 .izoh {
+            font-size: 35px;
+            font-weight: 200;
+            margin-left: 30px;
+            max-width: 500px;
+        }
+        .col2, .col4 {
+            flex-direction: row-reverse;
+            margin-left: 0;
+        }
+
+        .four {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(270deg, rgba(218, 193, 160, 0.8) 38.47%, rgba(193, 166, 131, 0.8) 89.42%);
+            margin-top: 50px;
+            position: relative;
+            padding: 50px 0 0 140px;
+        }
+        .four h1 {
+            text-align: center;
+            font-size: 50px;
+            line-height: 1.4;
+            max-width: 1900px;
+            font-family: 'Roboto';
+        }
+        .run {
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 50%;
+            object-fit: cover;
+            transform: rotateY(180deg);
+            opacity: 0.2;
+        }
+
+        .five {
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+            background: url(sororq.png)no-repeat center/cover  ;
+            background-size: 500px;
+            background-position: top right ;
+        }
+        .nima {
+            font-size: 72px;
+            margin-left: 140px;
+            font-family: 'Roboto';
+            margin-top: 134px;
+            color: #F3D7B3;
+        }
+        .nib {
+            width: 760px;
+            font-size: 30px;
+            margin-left: 140px;
+            color: #F3D7B3;
+            margin-top: 50px;
+            font-family: 'Roboto';
+        }
+        .si {
+            width: 860px;
+            font-size: 30px;
+            margin-left: 140px;
+            margin-top: 50px;
+            font-family: 'Roboto';
+            color: #FFFFFF;
+        }
+        .h {
+            width: 954px;
+            font-size: 40px;
+            color: #ffffff;
+            margin-top: 52px  ;
+            margin-left: 140px;
+        }
+        .sor {
+            position: relative;
+            top: 1000px;
+        }
+        #main-section {
+            width: 100%;
+            padding: 80px 100px;
+        }
+
+        #block-one {
+            margin-left: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 120px;
+        }
+
+        #block-one-text {
+            width: 45%;
+        }
+
+        @media (max-width: 420px) {
+            .first, .second, .third, .four, .five, .six, .seven, .ten, .eleven, .oga, .lastas {
+                width: 100% !important;
+                height: auto !important;
+                padding: 40px 15px !important;
+                margin: 0 !important;
+                overflow: hidden;
+            }
+
+            .big {
+                font-size: 32px !important;
+                line-height: 1.1 !important;
+                margin: 40px 0 20px 0 !important;
+                width: 100% !important;
+                text-align: center;
+            }
+
+            .logo {
+                width: 160px !important;
+                height: auto !important;
+                margin: 0 auto !important;
+                display: block;
+            }
+
+            .qabul, .sila, .nib, .si, .h, .daq, .faw, .ctr, .zach, .lastas h1 {
+                font-size: 15px !important;
+                width: 100% !important;
+                margin: 15px 0 !important;
+                padding: 0 !important;
+                text-align: center;
+                line-height: 1.5 !important;
+                left: 0 !important;
+            }
+
+            .tugma {
+                width: 220px !important;
+                height: 50px !important;
+                margin: 30px auto !important;
+                display: block;
+                font-size: 12px !important;
+            }
+
+            .teg, .siz, .nima, .tens, .pew, .kak {
+                font-size: 28px !important;
+                margin: 0 0 20px 0 !important;
+                text-align: center !important;
+                width: 100% !important;
+            }
+
+            .nur, .run, .ber, .olma, .olmaa, .xotin {
+                position: relative !important;
+                width: 100% !important;
+                max-width: 250px !important;
+                height: auto !important;
+                margin: 20px auto !important;
+                display: block;
+                left: 0 !important;
+                top: 10% !important;
+                transform: none !important;
+            }
+
+            .col1, .col2, .col3, .col4 {
+                flex-direction: column !important;
+                gap: 20px !important;
+                width: 100% !important;
+                margin: 0 0 30px 0 !important;
+                align-items: center;
+            }
+
+            .col1 img, .col2 img, .col3 img, .col4 img {
+                width: 100% !important;
+                height: auto !important;
+                display: block !important;
+            }
+
+            .izoh {
+                font-size: 18px !important;
+                margin: 0 !important;
+                text-align: center;
+            }
+
+            .cc, .ccc {
+                width: 100% !important;
+                margin: 20px 0 !important;
+                height: auto !important;
+                padding: 30px 15px !important;
+                position: relative !important;
+                left: 0 !important;
+                top: 0 !important;
+                box-shadow: 0px 0px 20px 0px #ffffff66;
+            }
+
+            .cc h1, .ccc h1, .dars {
+                margin: 10px 0 !important;
+                font-size: 20px !important;
+                text-align: center;
+            }
+
+            .ash {
+                width: 100% !important;
+                height: auto !important;
+                margin: 20px 0 0 0 !important;
+            }
+
+            .ich {
+                width: 100% !important;
+                margin: 20px 0 !important;
+                height: auto !important;
+            }
+
+            .ich p {
+                width: 100% !important;
+                font-size: 14px !important;
+                margin: 0 !important;
+            }
+
+            .bor {
+                font-size: 20px !important;
+                width: 100% !important;
+                margin: 20px 0 !important;
+                text-align: center;
+            }
+
+            .bor span {
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+
+            .trees {
+                position: relative !important;
+                left: 0 !important;
+                margin-top: 20px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .first, .second, .third, .four {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+            .izoh {
+                display: none;
+            }
+            .logo {
+                width: 200px;
+                height: auto;
+                margin-left: 30px;
+            }
+            .big {
+                font-size: 50px;
+                width: 90%;
+                margin-left: 30px;
+            }
+            .qabul {
+                width: 90%;
+                margin-left: 30px;
+                font-size: 14px;
+            }
+            .tugma {
+                margin-left: 30px;
+            }
+            .second .teg {
+                font-size: 48px;
+            }
+            .second .sila {
+                font-size: 20px;
+                max-width: 90%;
+            }
+            .second .nur {
+                width: 100%;
+                position: relative;
+                top: 20px;
+                right: 0;
+                height: auto;
+                margin-top: 20px;
+            }
+            .siz {
+                font-size: 36px;
+            }
+            .col1, .col2, .col3, .col4 {
+                flex-direction: column;
+                width: 100%;
+                margin-bottom: 40px;
+            }
+            .col1 img, .col2 img, .col3 img, .col4 img {
+                width: 100%;
+                height: auto;
+                margin-bottom: 20px;
+            }
+            .col1 .izoh, .col2 .izoh, .col3 .izoh, .col4 .izoh {
+                margin-left: 0;
+                text-align: center;
+            }
+            .four h1 {
+                font-size: 24px;
+                max-width: 100%;
+            }
+            .run {
+                width: 100%;
+                height: auto;
+                position: relative;
+                transform: none;
+                opacity: 0.3;
+                margin-top: 20px;
+            }
+           .si {
+            margin-bottom: 70px;
+            width: 500px;
+           }
+           .h {
+            display: none;
+           }
+            .ber, .olma, .trees, .ccc, .xotin {
+                display: none;
+            }
+            .ich {
+                position: relative;
+                left: -13%;
+            }
+           .zach {
+    width: 500px !important;
+    max-width: 500px !important;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    left: -40%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+           
+        }
+        
+        #circle-one,
+        #circle-two {
+            width: 42px;
+            height: 42px;
+            background: #fff;
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        #title-one,
+        #title-two {
+            font-size: 28px;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        #desc-one,
+        #desc-two {
+            font-size: 15px;
+            line-height: 1.6;
+            opacity: 0.75;
+            margin-bottom: 20px;
+        }
+
+        #example-title {
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+
+        #example-list {
+            list-style: none;
+        }
+
+        #example-list li {
+            margin-bottom: 6px;
+            opacity: 0.8;
+        }
+
+        #block-one-image {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+        }
+
+        #block-one-image img {
+            width: 100%;
+            max-width: 724px;
+            transform: rotate(-3deg);
+            height: 306px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+        }
+
+        #block-two {
+            margin-left: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #block-two-text {
+            width: 45%;
+        }
+
+        #block-two-image {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+        }
+
+        #block-two-image img {
+            width: 100%;
+            max-width: 721px;
+            height: 465px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+        }
+        .asos {
+            font-size: 72px;
+            margin-left: 140px;
+            margin-bottom: 150px;
+            color: #F3D7B3;
+        }
+
+        #section-dark {
+            padding: 100px;
+        }
+
+        .circle {
+            width: 38px;
+            height: 38px;
+            background: #fff;
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-left: 190px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.6;
+            opacity: 0.75;
+        }
+
+        #block-3 {
+            display: flex;
+            justify-content: space-arund;
+            align-items: center;
+            margin-bottom: 120px;
+        }
+
+        #block-3-text {
+            width: 85%;
+        }
+
+        #block-3-image {
+            width: 45%;
+            text-align: center;
+        }
+
+        #block-3-image img {
+            max-width: 1004px;
+        }
+
+        #block-45 {
+            display: flex;
+            gap: 120px;
+            margin-bottom: 140px;
+        }
+
+        #block-4,
+        #block-5 {
+            width: 50%;
+        }
+
+        #block-4 img,
+        #block-5 img {
+            margin-top: 30px;
+            max-width: 220px;
+        }
+
+        #price-title {
+            font-size: 32px;
+            margin-bottom: 60px;
+        }
+
+        #price-cards {
+            display: flex;
+            gap: 80px;
+        }
+
+        .price-card {
+            width: 357px;
+            height: 681px;
+            background: rgba(0, 0, 0, 0.1);
+            margin-left: 250px;
+            border-radius: 16px;
+            border: 1px solid white;
+            padding: 60px;
+        }
+
+        .price-card h4 {
+            margin-bottom: 20px;
+        }
+
+        .price-card ul {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .price-card ul li {
+            font-size: 13px;
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        .price-box {
+            width: 200px;
+            height: 100px;
+            border-radius: 12px;
+            text-align: center;
+            background: url(rubl.jpg) no-repeat center/cover;
+            background-color: transparent;
+            margin-top: 400px;
+            margin-left: 10px;
+        }
+
+        .price-box span {
+            display: block;
+            font-size: 18px;
+            color: #000;
+            margin-bottom: 10px;
+            display: none;
+        }
+
+        .price-box button {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            display: none;
+        }
+        
+        .six {
+            width: 100%;
+            height: 100vh;
+            background: url(nax.png);
+            filter: brightness(2);
+        }
+        .kak {
+            font-size: 72px;
+            margin-left: 140px;
+            margin-top: 3px ;
+        }
+        .ich {
+            width: 650px;
+            height: 224px;
+            backdrop-filter: blur(40px);
+            background: rgba(0, 0, 0, 0.3);
+            margin-top: 157px;
+            margin-left: 140px;
+        }
+        .ich p {
+            padding: 10px;
+            width: 594px;
+            height: 224px;
+            margin-left:20px;
+            font-size: 19px;
+        }
+        .seven {
+            width: 100%;
+            height: 100vh;
+            background: black;
+            margin-top: 260px;
+        }
+        .xotin {
+            width: 312px;
+            height: 578px;
+            margin-top: 20px;
+            margin-left: 140px;
+        }
+
+        .zach {
+            width: 822px;
+            font-size: 18px;
+            margin-left: 50%;
+            position: absolute;
+            margin-top: 120px;
+        }
+
+        #section-checklist {
+            margin-top: 300px;
+            padding: 100px;
+        }
+
+        #checklist-title {
+            font-size: 20px;
+            margin-bottom: 50px;
+            max-width: 600px;
+        }
+
+        #checklist {
+            display: flex;
+            gap: 100px;
+            margin-bottom: 120px;
+        }
+
+        #checklist ul {
+            list-style: none;
+            width: 45%;
+        }
+
+        #checklist li {
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 22px;
+            opacity: 0.8;
+        }
+
+        .check {
+            width: 18px;
+            height: 18px;
+            border: 1px solid #fff;
+            border-radius: 4px;
+            margin-right: 15px;
+            position: relative;
+        }
+
+        .check::after {
+            content: "✓";
+            position: absolute;
+            font-size: 12px;
+            top: -1px;
+            left: 3px;
+        }
+
+        #reviews-title {
+            font-size: 30px;
+            margin-bottom: 50px;
+        }
+
+        #reviews {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+        }
+
+        .review {
+            position: relative;
+            width: 320px;
+        }
+
+        .review img {
+            width: 100%;
+            border-radius: 18px;
+        }
+
+        .main-review {
+            outline: 2px solid #2fa4ff;
+            outline-offset: 6px;
+        }
+
+        .play {
+            width: 46px;
+            height: 46px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 50%;
+            position: absolute;
+            bottom: 80px;
+            left: 20px;
+        }
+
+        .play::after {
+            content: "";
+            position: absolute;
+            left: 18px;
+            top: 13px;
+            border-left: 12px solid #000;
+            border-top: 8px solid transparent;
+            border-bottom: 8px solid transparent;
+        }
+
+        .name {
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+        .role {
+            font-size: 12px;
+            opacity: 0.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0px 0px;
+        }
+
+        .title-main {
+            margin-top: 400px;
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .reviews-title {
+            font-size: 2.5rem;
+            color: #d4af37; 
+            margin: 60px 0 30px 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .check-box {
+            background: #fff;
+            color: #000;
+            font-size: 12px;
+            border-radius: 3px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .benefit-item p {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #ccc;
+        }
+
+        .reviews-grid {
+            position: absolute;
+            left: 140px;
+            display: flex;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            text-align: center;
+        }
+
+        .video-placeholder {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
+        .video-placeholder img {
+            width: 100%;
+            display: block;
+            filter: brightness(0.7);
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px;
+            height: 50px;
+            background: rgba(212, 175, 55, 0.8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 0 15px #d4af37;
+        }
+
+        .review-card h3 {
+            font-size: 1rem;
+            margin: 10px 0 5px;
+            color: #eee;
+        }
+
+        .review-card p {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        @media (max-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .ten {
+            width: 100%;
+            height: 200vh;
+            background: black;
+        }
+        .tens {
+            font-size: 72px;
+            color: #F3D7B3;
+            margin-left: 140px;
+        }
+        .bor {
+            width: 500px;
+            margin-left: 140px;
+            font-size: 30px;
+        }
+        .bor span {
+            width: 68px;
+            height: 68px;
+            font-size: 40px;
+            color:#F3D7B3;
+            border-radius: 50%;
+            box-shadow: 2px 2px 2px  #F3D7B3;
+        }
+
+        .container {
+            position: relative;
+            top: 500px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .cards-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+        }
+
+        .card {
+            flex: 0 1 48%;               
+            max-width: 520px; 
+            height: 300px;            
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            aspect-ratio: 2 / 3;         
+            background-color: #222;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 64px;
+            height: 64px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(4px);
+            transition: all 0.25s ease;
+        }
+
+        .card:hover .play-button {
+            background: rgba(255, 0, 128, 0.75);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .play-icon {
+            width: 0;
+            height: 0;
+            border-top: 14px solid transparent;
+            border-bottom: 14px solid transparent;
+            border-left: 20px solid white;
+            margin-left: 4px;
+        }
+
+        .name {
+            position: absolute;
+            bottom: 24px;
+            left: 24px;
+            right: 24px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+        }
+
+        
+
+        @media (max-width: 420px) {
+          .xotin{
+            display: none;
+          }
+            .container {
+                position: relative;
+                top: 100px;
+            }
+            .card {
+                flex: 0 1 100%;
+                max-width: 100%;
+                aspect-ratio: 4 / 5;
+            }
+
+            .play-button {
+                width: 80px;
+                height: 80px;
+            }
+
+            .play-icon {
+                border-top: 18px solid transparent;
+                border-bottom: 18px solid transparent;
+                border-left: 26px solid white;
+                margin-left: 6px;
+            }
+
+            .name {
+                font-size: 1.05rem;
+                bottom: 20px;
+                left: 20px;
+                right: 20px;
+            }
+
+            .cards-wrapper {
+                gap: 32px;
+            }
+
+        }
+
+
+        .daq {
+            width: 460px;
+            font-size: 30px;
+            color: #ffffff;
+            margin-left: 140px;
+            margin-top: 54px;
+        }
+        .odin {
+            margin-top: 143px;
+        }
+        .faw {
+            width: 450px;
+            font-size: 30px;
+            color: #ffffff;
+            margin-left: 140px;
+            margin-top: 54px;
+        }
+        .ber {
+            position: absolute;
+            left: 40%;
+            margin-top: 5%;
+        }
+    
+        .odna {
+            margin-top: 266px;
+        }
+        .eleven {
+            width: 100%;
+            height: 200vh;
+            background: black;
+        }
+        .pew {
+            margin-left: 140px;
+            font-size: 72px;
+            color: #F3D7B3;
+            font-family: 'Roboto';
+        }
+        .odnas {
+            margin-top: 100px;
+        }
+        .tree {
+            margin-top: 300px;
+        }
+        .ctr {
+            width: 323px;
+            font-size: 30px;
+            background: transparent;
+            color: #ffffff;
+            margin-left: 140px;
+            margin-top: 86px;
+        }
+        .olma {
+            width: 207px;
+            height: 282px;
+            position: absolute;
+            left: 27%;
+            margin-top: 10%;
+        }
+        .trees {
+            position: absolute;
+            left: 50%;
+            margin-top: -450px;
+        }
+        .olmaa {
+            width: 207px;
+            height: 392px;
+            position: absolute;
+            left: 72%;
+            margin-top: 16%;
+        }
+        .oga {
+            width: 100%;
+            height: 100vh;
+            background: black;
+        }
+        .cc {
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 12px;
+            width: 470px;
+            margin-left: 140px;
+            margin-top: 50px;
+            height: 700px;
+            filter: blur(-10px);
+            box-shadow: 0px 0px 40px 0px #ffffff;
+        }
+        .cc h1 {
+            font-size: 28px;
+            margin-left: 43px;
+            position: relative;
+            top: 40px;
+            color: #F3D7B3;
+        }
+        .ccc h1 {
+            font-size: 28px;
+            margin-left: 43px;
+            position: relative;
+            top: 40px;
+            color: #F3D7B3;
+        }
+        .dars {
+            margin-left: 140px;
+            margin-top: 40px;
+            font-size: 25px;
+            color: #F3D7B3;
+        }
+        .ash {
+            width: 396px;
+            height: 226px;
+            margin-left: 40px;
+            margin-top: 190px;
+        }
+        .ccc {
+            position: absolute;
+            left: 60%;
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            width: 470px;
+            margin-top: -700px;
+            height: 700px;
+            box-shadow: 0px 0px 40px 0px #ffffff;
+            background: linear-gradient(180deg, #1F1F1F 0%, rgba(31, 31, 31, 0) 79.32%);
+        }
+        .lastas {
+            width: 100%;
+            height: 100%;
+            background: black;
+        }
+        .lastas h1 {
+            width: 625px;
+            font-size: 30px;
+            margin-left: 140px;
+            color: #ffffff;
+        }
+
+
+
+
+
+
+
+         @media (max-width: 998px) {
+            .first, .second, .third, .four {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+            .izoh {
+                display: none;
+            }
+            .logo {
+                width: 400px;
+                height: auto;
+                margin-left: 30px;
+            }
+            .big {
+                font-size: 60px;
+                width: 90%;
+                margin-left: 30px;
+            }
+            .qabul {
+                width: 90%;
+                margin-left: 30px;
+                font-size: 14px;
+            }
+            .tugma {
+                margin-left: 30px;
+            }
+            .second .teg {
+                font-size: 48px;
+            }
+            .second .sila {
+                font-size: 20px;
+                max-width: 90%;
+            }
+            .second .nur {
+                width: 100%;
+                position: relative;
+                top: 20px;
+                right: 0;
+                height: auto;
+                margin-top: 20px;
+            }
+            .siz {
+                font-size: 36px;
+            }
+            .col1, .col2, .col3, .col4 {
+                flex-direction: column;
+                width: 100%;
+                margin-bottom: 40px;
+            }
+            .col1 img, .col2 img, .col3 img, .col4 img {
+                width: 100%;
+                height: auto;
+                margin-bottom: 20px;
+            }
+            .col1 .izoh, .col2 .izoh, .col3 .izoh, .col4 .izoh {
+                margin-left: 0;
+                text-align: center;
+            }
+            .four h1 {
+                font-size: 24px;
+                max-width: 100%;
+            }
+            .run {
+                width: 100%;
+                height: auto;
+                position: relative;
+                transform: none;
+                opacity: 0.3;
+                margin-top: 20px;
+            }
+           .si {
+            margin-bottom: 70px;
+            width: 600px;
+           }
+           .h {
+            display: none;
+           }
+            .ber, .olma, .trees, .ccc, .xotin {
+                display: none;
+            }
+            .ich {
+                position: relative;
+                left: -13%;
+            }
+           .zach {
+    width: 500px !important;
+    max-width: 500px !important;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    left: -40%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+           
+        }
+        @media (max-width: 1450px) {
+          .izoh{
+
+            display: none;
+          }
+         .odam1 {
+          margin: 0 auto;
+         }
+          .ber {
+            display: none;
+          }
+          .tens {
+            width: 1100px;
+          }
+          .trees {
+            display: none;
+          }
+          .olma {
+            margin-left: 100px;
+          }
+          .nur {
+            z-index: -1;
+          }
+          .lastas {
+            display: none;
+          }
+          .seven {
+            display: none;
+          }
+          .zach {
+            display: none;
+          }
+        }
+    </style>
+</head>
+<body>
+
+<div data-aos="fade-down" class="first">
+    <img class="logo" src="logo.png" alt="Logo">
+    <h1 data-aos="fade-down" class="big">ЗАЖГИТЕ СВОЁ СОЛНЦЕ</h1>
+    <p class="qabul">Получите свой индивидуальный список солнцезажегающих <br> действий от астролога Евгении Чумаковой, который поможет вам <br> начать новую счастливую жизнь</p>
+    <button class="tugma">Зажечь свое солнце</button>
+</div>
+
+<div data-aos="fade-down"  class="second">
+    <h1 data-aos="fade-down" class="teg">Что такое солнце?</h1> 
+    <p class="sila">Солнце – это наша энергия, сила, <br> воля и главная “хотелка”.<br><br>
+    Солнце - это ваша энергетическая<br> машина, от которой приходят силы,<br> деньги, новые возможности, все<br> что необходимо.</p>
+    <img class="nur" src="nur.png" alt="Nur Image">
+</div>
+
+<div class="third">
+    <h1 class="siz">Вам знакомы эти чувства?</h1>
+
+    <div class="col1">
+        <img class="odam1" src="odam1.png" alt="Odam1">
+        <p data-aos="fade-down" class="izoh"><b>Отсутствие желаний</b><br><br>Ничего не хотите не от изобилия и <br> удовлетворенности, а от потери <br> интереса к жизни</p>
+    </div>
+
+    <div class="col2">
+        <img class="odam1" src="odam3.png" alt="Odam3">
+        <p data-aos="fade-down" class="izoh"><b>Отсутствие желаний</b><br><br>Ничего не хотите не от изобилия и <br> удовлетворенности, а от потери <br> интереса к жизни</p>
+    </div>
+
+    <div class="col3">
+        <img class="odam1" src="odam6.png" alt="Odam6">
+        <p data-aos="fade-down" class="izoh"><b>Отсутствие желаний</b><br><br>Ничего не хотите не от изобилия и <br> удовлетворенности, а от потери <br> интереса к жизни</p>
+    </div>
+
+    <div class="col4">
+        <img  class="odam1" src="odam7.png" alt="Odam7">
+        <p data-aos="fade-down" class="izoh"><b>Отсутствие желаний</b><br><br>Ничего не хотите не от изобилия и <br> удовлетворенности, а от потери <br> интереса к жизни</p>
+    </div>
+</div>
+
+<div class="four">
+    <h1 data-aos="fade-down">То, что с вами происходит психологи бы назвали <br> “эмоциональным выгоронием”. <br><br>
+Астрологи скажут что ваше Солнце не работает</h1>
+</div>
+
+<div data-aos="fade-down" class="five">
+    <h1 data-aos="fade-down" class="nima">
+        Что же делать?
+    </h1>
+    <p data-aos="fade-down" class="nib">
+        Чтобы включить ваше Солнце, вернуть вам себя и подключиться к состоянию Потока, необходимо регулярно выполнять определенные действия.
+    </p>
+    <p data-aos="fade-down" class="si">
+        На основе данных о ваших времени, дате и месте рождения составляется натальная карта, по которой определяется положение Солнца и влияние на него других планет. Это то, каким вас задумала Вселенная или Творец. Назовем это ваши “заводские настройки”.
+Они индивидуальны для каждого. Некоторые даже могут вас шокировать!
+    </p>
+    <h1 data-aos="fade-down" class="h">
+        Получите свой персональный список из 15-30 действий. Действуйте! И наблюдайте за тем, как меняется ваша жизнь!
+    </h1>
+</div>
+
+<div class="ten">
+    <h1 data-aos="fade-down" class="tens">Вы получите файл содержащий:</h1>
+    <div data-aos="fade-down" class="odin">
+        <img class="ber" src="bir.png">
+        <h1 class="bor"><span>1</span> 15-30 Солцезажигающих действий</h1>
+        <p data-aos="fade-down" class="daq">Индивидуальные для каждого действия, которые желательно перевести в привычки и выполнять каждый день. </p>
+        <p data-aos="fade-down" class="faw">Например:
+- аэротруба
+- скалолазание
+- готовить для близких
+- заниматься сексом
+- коллекционирование</p>
+    </div>
+    <div class="odna">
+        <img class="ber" src="bir.png">
+        <h1 data-aos="fade-down" class="bor"><span>2</span> 15-30 Солцезажигающих действий</h1>
+        <p data-aos="fade-down" class="daq">Индивидуальные для каждого действия, которые желательно перевести в привычки и выполнять каждый день. </p>
+        <p data-aos="fade-down" class="faw">Например:
+- аэротруба
+- скалолазание
+- готовить для близких
+- заниматься сексом
+- коллекционирование</p>
+    </div>
+</div>
+
+<div class="eleven">
+    <h1 data-aos="fade-down" class="pew">В пакете premium</h1>
+    <div data-aos="fade-down" class="odnas">
+        <img class="ber" src="nota.png">
+        <h1 class="bor"><span>3</span> 15-30 Солцезажигающих действий</h1>
+        <p data-aos="fade-down" class="daq">Индивидуальные для каждого действия, которые желательно перевести в привычки и выполнять каждый день. </p>
+    </div>
+    <div class="tree">
+        <img class="olma" src="olmos.png">
+        <h1 data-aos="fade-down" class="bor"><span>4</span>Какие камни вам подходят</h1>
+        <p data-aos="fade-down" class="ctr">Каждый минерал несет в себе определенную энергию. Подберем тот, который гармонизирует вашу жизнь</p>
+    </div>
+    <div class="trees">
+        <img class="olmaa" src="gul.png">
+        <h1 data-aos="fade-down" class="bor"><span>4</span>Какие камни вам подходят</h1>
+        <p data-aos="fade-down" class="ctr">Каждый минерал несет в себе определенную энергию. Подберем тот, который гармонизирует вашу жизнь</p>
+    </div>
+</div>
+
+<div class="oga">
+    <h1 data-aos="fade-down" class="pew">Стоимость:</h1>
+    <div  class="cc">
+        <h1 data-aos="fade-down">Пакет Standart</h1>
+        <h1 data-aos="fade-down" class="dars">☑   15-30 Солцезажигающих действий </h1>
+        <h1 data-aos="fade-down" class="dars">☑   15-30 Солцезажигающих действий </h1>
+        <h1 data-aos="fade-down" class="dars">☑   15-30 Солцезажигающих действий </h1>
+        <img class="ash" src="dars.png">
+    </div>  
+    <div class="ccc">
+        <h1 data-aos="fade-down">Пакет Standart</h1>
+        <h1 data-aos="fade-down" class="dars">☑   15-30 Солцезажигающих действий </h1>
+        <h1 class="dars">☑  15-30 Солцезажигающих действий </h1>
+        <h1 class="dars">☑  15-30 Солцезажигающих действий </h1>
+        <img class="ash" src="dars.png">
+    </div>  
+</div>
+
+<div class="six">
+    <h1 class="kak">Как понять, что Солнце заработало!?</h1>
+    <div class="ich">
+        <p>Чудесное, загадочное и непонятно как достигаемое состояние ПОТОКА. Это настолько избитое понятие, что, возможно, вас уже от него тошнит. Это как популярные фразочки типа «люби себя», «будь в моменте», «осознанность»! Что это все значит? Все про это трубят, но каково это, вы не узнаете, пока не почувствуете сами. Пока не ЗАХОТИТЕ это почувствовать. </p>
+    </div>
+    <div class="seven">
+        <p class="zach">Как хорошо описано в книге «Хохот Шамана», мы можем описать лишь то, что когда либо делали или делаем постоянно. И то, какие чувства мы при этом испытываем. У каждого оно будет своё, даже если мы внешне делаем одно и то же. 
+Так и тут. Потоковое состояние мы можем вспомнить из детства, когда мы могли, не замечая времени, людей, дождя часами варить суп для любимой куклы из воды из лужи и трухлявого пня. Или гонять мяч, прятаться, чтоб подольше искали, рассказывать страшилки и бояться... во всем этом есть ИГРА. Мы как будто играли в жизнь, и не было ничего больше в этом мире. Мы растворялись в моменте. 
+А потом родительские предписания, бабушкины установки, общественное порицание, социальные нормы - и всё... вот они мы новые, удобные обществу роботы. 
+И не удивительно, что к 30, когда «злой» учитель Сатурн возвращается, мы либо приумножаем все накопленное, либо впадаем в депрессию «кто я и где я и зачем я»</p>
+        <img class="xotin" src="xotin.png">
+    </div>
+</div>
+
+<div class="lastas">
+    <h1>Итак, работающее, проработанное, горящее Солнце это:</h1>
+</div>
+
+<div class="container">
+    <div class="cards-wrapper">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800" alt="">
+            <div class="play-button">
+                <div class="play-icon"></div>
+            </div>
+            <div class="name">
+                Кристина Жегунова<br>PR директор, блогер
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="">
+            <div class="play-button">
+                <div class="play-icon"></div>
+            </div>
+            <div class="name">
+                Кристина Жегунова<br>PR директор, блогер
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800" alt="">
+            <div class="play-button">
+                <div class="play-icon"></div>
+            </div>
+            <div class="name">
+                Кристина Жегунова<br>PR директор, блогер
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="">
+            <div class="play-button">
+                <div class="play-icon"></div>
+            </div>
+            <div class="name">
+                Кристина Жегунова<br>PR директор, блогер
+            </div>
+        </div>
+
+    </div>
+</div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
